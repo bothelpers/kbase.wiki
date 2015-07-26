@@ -7,4 +7,5 @@ I'll try and find related materials to that topic, usually a page from the [wiki
 
 #### `thanks @username #tag`
 This will give another user some karma points! Reward users who give you some help inside the chats.
+If you add the `#tag` we'll archive the chat so others can search for it later with that tag.
 
