@@ -6,6 +6,7 @@ mostly used in one liners for simple tests and replacements, like this:
 ```js
 var x = false;
 var s = x ? "yes" : "no";
-console.log(s)
+console.log(s)  //->  "no"
+
 ```
 
