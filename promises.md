@@ -8,4 +8,4 @@ new Promise(executor);
 new Promise(function(resolve, reject) { ... });
 ```
 
-[image](https://mdn.mozillademos.org/files/8633/promises.png)
+![https://mdn.mozillademos.org/files/8633/promises.png](MDN image)
