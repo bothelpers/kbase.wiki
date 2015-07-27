@@ -118,8 +118,7 @@
       .to.contain('text')
       .to.have('.selector')
 
-### References
- * [ricostacruz CheatSheets](https://github.com/rstacruz/cheatsheets)
- * http://chaijs.com/api/assert/
-
+----
+> * [ricostacruz CheatSheets](https://github.com/rstacruz/cheatsheets)
+> * :speech_balloon: [Discuss on gitter](https://gitter.im/bothelp/testing)
 
