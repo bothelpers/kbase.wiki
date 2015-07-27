@@ -39,3 +39,5 @@ assert.doesNotThrow
 assert.operator(1, '<', 2)
 assert.closeTo(actual, expected)
 ```
+
+ * [ricostacruz CheatSheets](https://github.com/rstacruz/cheatsheets)
