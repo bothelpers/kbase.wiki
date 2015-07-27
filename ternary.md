@@ -1,4 +1,4 @@
-# Ternary operator
+## Ternary operator
 
 Replaces a long if/then block.
 mostly used in one liners for simple tests and replacements, like this:
