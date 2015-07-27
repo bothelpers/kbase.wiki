@@ -1,8 +1,8 @@
 # Chai.js
 
 Chai is a testing framework. 
-Try `help chai assert`
-Try `help chai expectations`
+- `help chai assert`
+- `help chai expectations`
 
 ### Assert
 
