@@ -41,3 +41,4 @@ assert.closeTo(actual, expected)
 ```
 
  * [ricostacruz CheatSheets](https://github.com/rstacruz/cheatsheets)
+ * [chatroom here! :speech_balloon: ](https://gitter.im/bothelp/testing)
