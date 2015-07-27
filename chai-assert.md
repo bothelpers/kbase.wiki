@@ -40,5 +40,6 @@ assert.operator(1, '<', 2)
 assert.closeTo(actual, expected)
 ```
 
- * [ricostacruz CheatSheets](https://github.com/rstacruz/cheatsheets)
- * :speech_balloon: [Discuss on gitter](https://gitter.im/bothelp/testing)
+> * [ricostacruz CheatSheets](https://github.com/rstacruz/cheatsheets)
+
+> * :speech_balloon: [Discuss on gitter](https://gitter.im/bothelp/testing)
