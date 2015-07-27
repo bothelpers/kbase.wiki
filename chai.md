@@ -120,5 +120,5 @@
 
 ----
 > [ricostacruz CheatSheets](https://github.com/rstacruz/cheatsheets)
-> :speech_balloon: [Discuss on gitter](https://gitter.im/bothelp/testing)
+:speech_balloon: [Discuss on gitter](https://gitter.im/bothelp/testing)
 
