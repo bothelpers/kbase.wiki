@@ -86,6 +86,7 @@
 
 ### Chai-jQuery
 
+```js
     global.jQuery = ...;
     chai.use(require('chai-jquery'));
 
@@ -117,13 +118,10 @@
       .to.exist
       .to.contain('text')
       .to.have('.selector')
-
-----
-
-:speech_balloon: 
+```
 
 [ricostacruz CheatSheets](https://github.com/rstacruz/cheatsheets)
 
- :speech_balloon: [Discuss on gitter](https://gitter.im/bothelp/testing)
+:speech_balloon: [Discuss on gitter](https://gitter.im/bothelp/testing)
 
 > * :speech_balloon: [Discuss on gitter](https://gitter.im/bothelp/testing)
