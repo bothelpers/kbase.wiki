@@ -119,7 +119,7 @@
       .to.have('.selector')
 
 ### References
-
+ * [ricostacruz CheatSheets](https://github.com/rstacruz/cheatsheets)
  * http://chaijs.com/api/assert/
 
 
